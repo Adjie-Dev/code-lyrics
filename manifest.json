@@ -1,0 +1,9 @@
+{
+  "name": "Code Lyrics",
+  "description": "Synced lyrics shown as code being typed in an editor, with a 3D camera that follows the cursor. Rust, JavaScript or Python.",
+  "preview": "docs/preview.png",
+  "main": "dist/spicetify/code-lyrics.js",
+  "readme": "README.md",
+  "authors": [{ "name": "Adjie-Dev", "url": "https://github.com/Adjie-Dev" }],
+  "tags": ["lyrics", "visualizer", "code"]
+}

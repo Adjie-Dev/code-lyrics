@@ -1,0 +1,5 @@
+node_modules/
+.remember/
+.codegraph/
+dist/dev/
+*.mp4
